@@ -1,0 +1,18 @@
+# crohn_tools_env.yml
+name: crohn_tools_env
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.9
+  - fastp
+  - sra-tools
+  - pandas
+  - numpy
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - r-base
+  - r-ggplot2
+  - bioconductor-deseq2

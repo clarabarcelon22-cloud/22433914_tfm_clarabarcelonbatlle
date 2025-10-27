@@ -1,0 +1,9 @@
+# deeparg_env.yml
+name: deeparg_env
+channels:
+  - bioconda
+  - conda-forge
+  - defaults
+dependencies:
+  - deeparg
+  - python=2.7

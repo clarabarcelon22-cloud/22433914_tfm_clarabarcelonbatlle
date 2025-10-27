@@ -1,0 +1,15 @@
+name: kraken_env
+channels:
+  - defaults
+dependencies:
+  - bracken
+  - kraken2
+  - numpy
+  - pandas
+  - matplotlib
+  - seaborn
+  - openpyxl
+  - scikit-learn
+  - scikit-bio
+  - curl
+prefix: /home/clara/miniconda3/envs/kraken_env
